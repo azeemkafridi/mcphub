@@ -42,6 +42,7 @@ export interface SystemConfig {
   toolPolicies?: import('../../../src/types/toolPolicy.js').ToolPolicyRule[];
   routing?: {
     enableGlobalRoute?: boolean;
+    globalRouteInstructions?: string;
     enableGroupNameRoute?: boolean;
     enableBearerAuth?: boolean;
     bearerAuthKey?: string;

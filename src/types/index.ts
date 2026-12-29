@@ -351,6 +351,7 @@ export interface SystemConfig {
   routing?: {
     events?: import('./mcpEvents.js').McpEventsSettings;
     enableGlobalRoute?: boolean; // Controls whether the /sse endpoint without group is enabled
+    globalRouteInstructions?: string; // Optional MCP initialize instructions for unified routes (/mcp, /sse, $smart)
     enableGroupNameRoute?: boolean; // Controls whether group routing by name is allowed
     enableBearerAuth?: boolean; // Controls whether MCP endpoints require bearer authentication
     bearerAuthKey?: string; // Legacy bearer auth key (used for one-time migration)
